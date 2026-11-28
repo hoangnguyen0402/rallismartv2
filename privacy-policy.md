@@ -3,7 +3,14 @@ layout: page
 title: Chính Sách Bảo Mật
 subtitle: Chính sách bảo mật thông tin cho ứng dụng RalliSmart
 ---
+
+<div class="lang-switch">
+  <a href="#vi">🇻🇳 Tiếng Việt</a>
+  <a href="#en">🇬🇧 English</a>
+</div>
+
 # Chính sách bảo mật thông tin
+{: #vi }
 
 **Tên ứng dụng:** RalliSmart
 
@@ -132,6 +139,7 @@ Hotline: [1900 2098](tel:19002098)
 ---
 
 # Privacy Policy
+{: #en }
 
 **Application name:** RalliSmart
 

@@ -469,3 +469,30 @@
   /* Custom */
   .go-home {
     text-align: center; }
+
+/* =Language switch *//*************************************************************/
+  .lang-switch {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    margin: 0 0 24px;
+    padding: 12px 0;
+    background-color: var(--bg); }
+
+  .lang-switch a {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid var(--brand);
+    border-radius: 999px;
+    color: var(--brand-dark);
+    font-weight: 700;
+    font-size: 95%; }
+
+  .lang-switch a:hover {
+    background-color: var(--brand);
+    color: #FFFFFF;
+    text-decoration: none; }
