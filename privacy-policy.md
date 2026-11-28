@@ -44,9 +44,9 @@ Dữ liệu cá nhân có thể được thu thập và sử dụng cho các m�
 
 ## 4. Phạm vi và loại dữ liệu được thu thập
 
-- **Thông tin định danh:** họ tên/tên hiển thị; ngày sinh; giới tính; ảnh đại diện; mã định danh người dùng nội bộ; định danh đăng nhập Google/Apple; mã OTP.
+- **Thông tin định danh:** họ tên/tên hiển thị; ngày sinh; giới tính; ảnh đại diện; mã định danh người dùng nội bộ; định danh đăng nhập Google/Apple.
 - **Thông tin liên hệ:** số điện thoại; email; địa chỉ "nhà/ký túc xá" và tọa độ tương ứng khi người dùng tạo, quản lý không gian nhà thông minh; không thu thập địa chỉ cư trú cố định ngoài thông tin do người dùng khai báo cho không gian nhà.
-- **Thông tin tài khoản:** tên đăng nhập (số điện thoại/email); mật khẩu; mã OTP; ảnh đại diện; thông tin đăng nhập Google/Apple; danh sách phiên đăng nhập theo thiết bị; token xác thực/thông báo. Mật khẩu được lưu dạng băm/mã hóa phía máy chủ.
+- **Thông tin tài khoản:** tên đăng nhập (số điện thoại/email); mật khẩu; ảnh đại diện; thông tin đăng nhập Google/Apple; danh sách phiên đăng nhập theo thiết bị; token xác thực/thông báo. Mật khẩu được lưu dạng băm/mã hóa phía máy chủ.
 - **Thông tin giao dịch/đơn hàng/đăng ký dịch vụ:** đăng ký và sử dụng gói lưu trữ đám mây; thông tin đơn hàng/gói dịch vụ; dữ liệu đối soát; thông tin mời chia sẻ camera và phạm vi quyền được cấp.
 - **Thông tin thanh toán:** thông tin đơn hàng/gói lưu trữ đám mây và dữ liệu cần thiết cho thanh toán, đối soát; xử lý qua cổng thanh toán VNPay tại Việt Nam. Ứng dụng không xác minh việc trực tiếp lưu trữ thông tin thẻ/tài khoản ngân hàng.
 - **Dữ liệu kỹ thuật:** mã định danh thiết bị; tên thiết bị; hãng/model; hệ điều hành; phiên bản ứng dụng; token thông báo đẩy (FCM/VoIP); danh sách phiên đăng nhập theo thiết bị; thông tin kỹ thuật camera (serial, MAC, IP, firmware, trạng thái, cường độ sóng WiFi); địa chỉ luồng RTSP; nhật ký lỗi/sự cố và ngữ cảnh kỹ thuật, có thể gồm địa chỉ IP qua Sentry.
@@ -166,9 +166,9 @@ Personal data may be collected and used for the following purposes: creating and
 
 ## 4. Scope and types of data collected
 
-- **Identification information:** full name/display name; date of birth; gender; avatar; internal user identifier; Google/Apple login identifier; OTP code.
+- **Identification information:** full name/display name; date of birth; gender; avatar; internal user identifier; Google/Apple login identifier.
 - **Contact information:** phone number; email; "home/dormitory" address and corresponding coordinates when the user creates and manages a smart home space; we do not collect a fixed residential address beyond the information declared by the user for the home space.
-- **Account information:** login name (phone number/email); password; OTP code; avatar; Google/Apple login information; list of login sessions by device; authentication/notification tokens. Passwords are stored in hashed/encrypted form on the server.
+- **Account information:** login name (phone number/email); password; avatar; Google/Apple login information; list of login sessions by device; authentication/notification tokens. Passwords are stored in hashed/encrypted form on the server.
 - **Transaction/order/service registration information:** registration and use of cloud storage packages; order/service package information; reconciliation data; camera sharing invitation information and the scope of granted permissions.
 - **Payment information:** order/cloud storage package information and data necessary for payment and reconciliation; processed through the VNPay payment gateway in Vietnam. The application does not verify direct storage of card/bank account information.
 - **Technical data:** device identifier; device name; manufacturer/model; operating system; application version; push notification tokens (FCM/VoIP); list of login sessions by device; camera technical information (serial, MAC, IP, firmware, status, WiFi signal strength); RTSP stream address; error/incident logs and technical context, which may include IP address via Sentry.

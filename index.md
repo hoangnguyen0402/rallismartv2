@@ -14,6 +14,10 @@ sitemap:
 
 Ứng dụng iOS (App Store): [https://apps.apple.com/vn/app/rallismart/id6473519029](https://apps.apple.com/vn/app/rallismart/id6473519029)
 
+# Sản phẩm thuộc giải pháp
+
+Xem các sản phẩm thuộc giải pháp nhà thông minh Rạng Đông: [https://rangdong.com.vn/nha-thong-minh-rang-dong.html](https://rangdong.com.vn/nha-thong-minh-rang-dong.html)
+
 ---
 
 # Hướng dẫn xoá tài khoản
