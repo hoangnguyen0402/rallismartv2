@@ -8,18 +8,11 @@ sitemap:
 
 <img src="{{ '/assets/img/logo.png' | prepend: site.baseurl }}" id="about-img" alt="RalliSmart">
 
-# Ứng dụng Android
+# Tải ứng dụng
 
-Dev: [https://install.appcenter.ms/.../.../.../fpt](https://install.appcenter.ms/users/tungpt46.fpt/apps/hirangdong-android/distribution_groups/fpt)
+Ứng dụng Android (Google Play): [https://play.google.com/store/apps/details?id=vn.com.rangdong.rallismartv3dev&hl=vi](https://play.google.com/store/apps/details?id=vn.com.rangdong.rallismartv3dev&hl=vi)
 
-Staging: [https://install.appcenter.ms/.../.../.../fpt-staging](https://install.appcenter.ms/users/tungpt46.fpt/apps/hirangdong-android/
-distribution_groups/fpt-staging)
-
-Production: [https://install.appcenter.ms/.../.../.../fpt-production](https://install.appcenter.ms/users/tungpt46.fpt/apps/hirangdong-android/distribution_groups/fpt-production)
-
-# Ứng dụng iOS
-
-Testflight: [https://testflight.apple.com/join/0Zg2onVM](https://testflight.apple.com/join/0Zg2onVM)
+Ứng dụng iOS (App Store): [https://apps.apple.com/vn/app/rallismart/id6473519029](https://apps.apple.com/vn/app/rallismart/id6473519029)
 
 ---
 

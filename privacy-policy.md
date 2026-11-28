@@ -95,7 +95,7 @@ Một số quyền có thể bị giới hạn khi việc thực hiện yêu c�
 
 ## 12. Phương thức và quy trình tiếp nhận yêu cầu
 
-Người dùng gửi yêu cầu qua các địa chỉ: rdlaco@hn.vnn.vn; ralacoexport@gmail.com; technical@rangdong.com.vn. Nội dung tối thiểu gồm họ tên, thông tin liên hệ, nội dung yêu cầu, thông tin chứng minh quyền yêu cầu và tài liệu liên quan (nếu có).
+Người dùng gửi yêu cầu qua các địa chỉ: cskh@rangdong.com.vn; technical@rangdong.com.vn. Nội dung tối thiểu gồm họ tên, thông tin liên hệ, nội dung yêu cầu, thông tin chứng minh quyền yêu cầu và tài liệu liên quan (nếu có).
 
 Công ty Cổ phần Bóng đèn Phích nước Rạng Đông có thể xác minh danh tính và quyền của người yêu cầu. Trường hợp từ chối hoặc chưa thể thực hiện, Công ty sẽ thông báo lý do trong phạm vi pháp luật cho phép.
 
@@ -112,7 +112,7 @@ Tài khoản và dữ liệu của bạn sẽ được xóa khỏi hệ thống.
 
 ## 14. Tiếp nhận và giải quyết khiếu nại, phản ánh
 
-Khi có khiếu nại hoặc phản ánh liên quan đến bảo mật thông tin, người dùng liên hệ rdlaco@hn.vnn.vn; ralacoexport@gmail.com; technical@rangdong.com.vn hoặc Hotline 1900 2098. Quy trình: tiếp nhận; xác minh; đánh giá; phản hồi; khắc phục hoặc chuyển cơ quan có thẩm quyền khi cần thiết.
+Khi có khiếu nại hoặc phản ánh liên quan đến bảo mật thông tin, người dùng liên hệ cskh@rangdong.com.vn; technical@rangdong.com.vn hoặc Hotline 1900 2098. Quy trình: tiếp nhận; xác minh; đánh giá; phản hồi; khắc phục hoặc chuyển cơ quan có thẩm quyền khi cần thiết.
 
 ## 15. Trách nhiệm của người dùng
 
@@ -128,11 +128,7 @@ CÔNG TY CỔ PHẦN BÓNG ĐÈN PHÍCH NƯỚC RẠNG ĐÔNG
 
 Địa chỉ: 87-89 Phố Hạ Đình, Phường Khương Đình, Thành phố Hà Nội, Việt Nam
 
-Mã số doanh nghiệp/mã số thuế: 0101526991
-
-Điện thoại: [(+84 - 24) 3 858 5038](tel:842438585038) / [3 858 4165](tel:842438584165)
-
-Email: [rdlaco@hn.vnn.vn](mailto:rdlaco@hn.vnn.vn) / [technical@rangdong.com.vn](mailto:technical@rangdong.com.vn)
+Email: [cskh@rangdong.com.vn](mailto:cskh@rangdong.com.vn) / [technical@rangdong.com.vn](mailto:technical@rangdong.com.vn)
 
 Hotline: [1900 2098](tel:19002098)
 
@@ -152,9 +148,7 @@ Hotline: [1900 2098](tel:19002098)
 Rang Dong Light Source and Vacuum Flask Joint Stock Company is responsible for collecting, managing and processing personal data through the application.
 
 - **Head office address:** 87-89 Ha Dinh Street, Khuong Dinh Ward, Hanoi City, Vietnam.
-- **Enterprise/tax code:** 0101526991.
-- **Email for personal data requests:** rdlaco@hn.vnn.vn / ralacoexport@gmail.com / technical@rangdong.com.vn.
-- **Phone/contact point:** 0904380868.
+- **Email for personal data requests:** cskh@rangdong.com.vn / technical@rangdong.com.vn.
 - **Hotline:** 1900 2098.
 - **Application/website address and support channels:**
   - App Store: [https://apps.apple.com/vn/app/rallismart/id6473519029](https://apps.apple.com/vn/app/rallismart/id6473519029)
@@ -223,7 +217,7 @@ Some rights may be limited where fulfilling the request affects legal obligation
 
 ## 12. Methods and procedures for receiving requests
 
-Users submit requests via: rdlaco@hn.vnn.vn; ralacoexport@gmail.com; technical@rangdong.com.vn. The minimum content includes full name, contact information, the request content, proof of the right to make the request and related documents (if any).
+Users submit requests via: cskh@rangdong.com.vn; technical@rangdong.com.vn. The minimum content includes full name, contact information, the request content, proof of the right to make the request and related documents (if any).
 
 Rang Dong Light Source and Vacuum Flask Joint Stock Company may verify the identity and rights of the requester. In case of refusal or inability to perform, the Company will notify the reason to the extent permitted by law.
 
@@ -240,7 +234,7 @@ Your account and personal information will be fully deleted.
 
 ## 14. Receiving and resolving complaints and reports
 
-For complaints or reports related to information security, users may contact rdlaco@hn.vnn.vn; ralacoexport@gmail.com; technical@rangdong.com.vn or Hotline 1900 2098. Process: receive; verify; assess; respond; remedy or refer to a competent authority when necessary.
+For complaints or reports related to information security, users may contact cskh@rangdong.com.vn; technical@rangdong.com.vn or Hotline 1900 2098. Process: receive; verify; assess; respond; remedy or refer to a competent authority when necessary.
 
 ## 15. Users' responsibilities
 
@@ -256,10 +250,6 @@ RANG DONG LIGHT SOURCE AND VACUUM FLASK JOINT STOCK COMPANY
 
 Address: 87-89 Ha Dinh Street, Khuong Dinh Ward, Hanoi City, Vietnam
 
-Enterprise/tax code: 0101526991
-
-Phone: [(+84 - 24) 3 858 5038](tel:842438585038) / [3 858 4165](tel:842438584165)
-
-Email: [rdlaco@hn.vnn.vn](mailto:rdlaco@hn.vnn.vn) / [technical@rangdong.com.vn](mailto:technical@rangdong.com.vn)
+Email: [cskh@rangdong.com.vn](mailto:cskh@rangdong.com.vn) / [technical@rangdong.com.vn](mailto:technical@rangdong.com.vn)
 
 Hotline: [1900 2098](tel:19002098)
