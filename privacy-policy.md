@@ -96,12 +96,10 @@ Công ty Cổ phần Bóng đèn Phích nước Rạng Đông có thể xác min
 
 Chúng tôi cung cấp cho bạn cách thức để xóa dữ liệu của bạn ngay trong ứng dụng.
 
-- **Bước 1:** Đăng nhập vào ứng dụng, chọn **Profile**
-  ![profile-1](/assets/img/profile-1.JPEG)
-- **Bước 2:** Bấm vào tên của bạn ở đầu trang để xem thông tin chi tiết tài khoản
-  ![profile-2](/assets/img/profile-2.JPEG)
-- **Bước 3:** Bấm vào xóa tài khoản, xác nhận:
-  ![profile-3](/assets/img/profile-3.JPEG)
+- **Bước 1:** Đăng nhập vào ứng dụng, chọn tab **Cài đặt**, sau đó chọn **Cài đặt chung** để mở trang **Tài khoản**
+  ![profile](/screenshots/profile.png)
+- **Bước 2:** Tại trang **Tài khoản**, chọn **Xoá tài khoản** và xác nhận bằng nút **Xoá**
+  ![select-delete](/screenshots/select-delete.png)
 
 Tài khoản và dữ liệu của bạn sẽ được xóa khỏi hệ thống.
 
@@ -225,12 +223,10 @@ Rang Dong Light Source and Vacuum Flask Joint Stock Company may verify the ident
 
 We provide a simple way to delete your personal information right inside the application.
 
-- **Step 1:** Login to the app, select the tab **Profile**
-  ![profile-1](/assets/img/en-profile-1.JPEG)
-- **Step 2:** Tap your name at the top of the screen
-  ![profile-2](/assets/img/en-profile-2.JPEG)
-- **Step 3:** Tap "Delete account" and confirm
-  ![profile-3](/assets/img/en-profile-3.JPEG)
+- **Step 1:** Login to the app, open the **Settings** tab, then select **General settings** to open the **Account** page
+  ![profile](/screenshots/profile.png)
+- **Step 2:** On the **Account** page, tap **Delete account** and confirm by tapping **Delete**
+  ![select-delete](/screenshots/select-delete.png)
 
 Your account and personal information will be fully deleted.
 
