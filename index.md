@@ -52,6 +52,634 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 1.6.0 (17): 09/11/2026
+
+**Sửa lỗi:**
+
+- Fix lỗi đơ/crash app trên iOS khi phóng to/thu nhỏ màn hình xem Camera Rạng Đông nhiều lần
+- Chỉ hiển thị cảnh báo bật phát sóng Wi-Fi HC khi tìm mạng ở tab Wi-Fi (bỏ cảnh báo khi chuyển từ LAN sang Wi-Fi)
+
+## 1.6.0 (16): 15/10/2026
+
+**Sửa lỗi:**
+
+- Sửa topic khi gửi/nhận bản tin dừng quét thiết bị qua cloud
+- Bổ sung thông báo bật wifi HC khi cấu hình wifi HC
+- Vô hiệu hoá tài khoản Camera Rạng Đông khi xoá tài khoản Ralli
+- Xoá chủ sở hữu camera rạng đông khi xoá nhà
+
+## 1.6.0 (5): 15/10/2026
+
+**Sửa lỗi:**
+
+- Fix lỗi không nhận được bản tin thiết bị mới và dừng quét thiết bị qua cloud
+- Fix: Lỗi nhảy bàn phím nhập mật khẩu Wifi cài đặt cho HC trên iOS
+- Validate nội dung rule thông báo không được để trống
+- Revert lại sao lưu HC cho HC02-HC03-HC04
+- Fix lỗi BCKP không xoá liên kết cũ
+
+**RaIO:**
+
+- Bổ sung thời gian đếm ngược khi quét thiết bị RaIO
+- Kiểm tra băng tần mạng wifi cấu hình thiết bị RaIO
+- Bổ sung trường hợp lí do đăng xuất khi đổi mật khẩu
+- Đồng bộ dữ liệu lập lịch khi có thay đổi
+- Bổ sung bật/tắt lập lịch
+
+## 1.6.0 (4): 10/10/2026
+
+- Tự động chọn tất cả nút của công tắc khi cài đặt cảnh cho nhóm
+- Đổi giao diện chi tiết ổ cắm đơn Tuya từ ảnh sang component
+
+## 1.6.0 (2): 09/10/2026
+
+- Cố định cỡ chữ app khi thay đổi cỡ chữ hệ thống
+- Tích hợp SDK RaIO và tính năng thiết bị CTCU, Ổ cắm đơn RaIO (thêm qua HC và WiFi)
+- Bổ sung màn hình quản lý thiết bị
+- Sửa lỗi:
+  - Sửa giao diện cài đặt mạng hc giống thiết kế
+  - Giao diện khi nhấn vào Cài đặt mạng: phân biệt HC01 và HC02
+  - Sao lưu hc bỏ button các bản sao lưu trước đó
+  - Bổ sung note cảnh báo màn hình quét wifi
+  - Bổ sung modal cảnh báo khi chuyển từ kết nối lan -> wifi
+
+## 1.6.0 (1): 06/10/2026
+
+- Update FLISDK fix lỗi crash app trên android
+- Fix: [Bug] Yêu cầu hiển thị Firmware Name ở màn hình thông tin camera
+- Fix: [Bug] Lỗi hiển thị sai dung lượng sử dụng thẻ nhớ tại thẻ chung "Cài đặt lưu trữ" sau khi thực hiện format thẻ nhớ
+- Tắt tính năng phát hiện con người đồng thời tắt các tính năng "theo dõi con người", "đóng khung người" (yêu cầu app không gửi lệnh tắt "theo dõi con người", "đóng khung người" để thiết bị có thể đồng bộ lại khi bật)
+- Fix: [Bug] App thao tác được khi điện thoại đã khóa màn hình do cấp quyền hoạt động nền (phục vụ tính năng button calling của camera)
+- Triển khai các tính năng mới:
+  - Tính năng cài đặt, cấu hình wifi cho HC
+  - Tính năng Sắp xếp, Yêu thích Kịch bản
+  - Tính năng cài đặt đầu ra thông báo cho rule
+  - Tính năng quét thiết bị qua cloud
+
+## 1.5.3 (197)
+
+- Cập nhật SDK camera VHome
+
+## 1.5.3 (196)
+
+- Hỗ trợ Camera Ralli tích hợp Cửa cuốn
+
+## 1.5.3 (195)
+
+- Hỗ trợ Camera VHT tích hợp Cửa cuốn
+- Hiển thị thông tin thiết bị liên kết với KDKP
+
+## 1.5.3 (194) (Android)
+
+- Khởi tạo Tuya SDK khi mở App
+
+## 1.5.3 (193)
+
+- Tính năng mới:
+  - Bổ sung border thẻ thiết bị đã được cài đặt trong tự động hóa, kịch bản
+  - Bổ sung trạng thái online, offline của thiết bị wifi ở màn hình trang chủ (Ổ cắm đơn, CTCU)
+  - Bổ sung text hiển thị phần trăm trạng thái điều khiển của thiết bị
+    - Phần trăm mở: Công tắc rèm BLE
+    - Phần trăm đóng: Công tắc cửa cuốn BLE-Wifi, Wifi
+  - Hỗ trợ Camera Viettel
+- Sửa lỗi:
+  - Sửa lỗi sai số thứ tự trong tên thiết bị khi thêm Công tắc 2 chiều không dây
+  - Sửa lỗi thao tác khi cuộn danh sách sắp xếp đầu ra tự động hóa, chỉ sắp xếp khi nhấn giữ vào icon sắp xếp trên thẻ
+  - Bổ sung đồng bộ thông tin nhà chưa đồng bộ thành công khi Mở App và khi có kết nối lại với Cloud
+  - Xoá dữ liệu Rule của thiết bị Tuya lưu trên Cloud Ralli khi nhận được bản tin xoá thiết bị
+- Camera Rạng Đông:
+  - Khi nhấn vào thẻ tìm kiếm thiết bị qua Bluetooth, app IOS không hiển thị cảnh báo "Bạn chưa bật Bluetooth"
+  - Sửa lỗi lấy sai giá trị khoảng cách giữa 2 lần cảnh báo
+  - Không hiển thị cảnh báo chưa bật bluetooth trên iOS
+  - Sửa text đăng kí cloud -> Đăng kí csh
+  - Bỏ quyền PTZ đối với camera Outdoor
+  - Hiển thị ip local thay vì ip public
+
+## 1.5.2 (191)
+
+- Android:
+  - Sử dụng lại thư viện MQTT V3 cho kết nối MQTT với các HC và Broker
+- Data Logger Rạng Đông:
+  - Thay đổi format của các giá trị phân tích định kỳ (Hàng ngày/tháng/năm/Tổng): Sản lượng, tiêu dùng, lưới (mua, hoàn), Pin (Sạc, xả)
+  - Tính năng mới: Cài đặt lại mạng WiFi cho Logger
+- Camera Rạng Đông:
+  - Sửa lỗi:
+    - Sửa lỗi không phản hồi khi format thẻ nhớ
+    - Sửa lỗi không đồng bộ tuần tra giữa các máy và khi thoát màn camera ra và vào lại
+    - Sửa đổi luồng multiview: xem stream 2 camera 1 thời điểm
+    - Kiểm tra quyền sử dụng camera của tài khoản và hiển thị thông báo nếu tài khoản không có quyền
+    - Sửa lỗi hiển thị tên camera trong danh sách có thể quét dù camera không còn phát Bluetooth
+    - Sửa lỗi không có popup cảnh báo khi người dùng cài thời gian giữa 2 lần cảnh báo <90 giây
+  - Tính năng mới:
+    - Bổ sung kiểm tra camera khuyến mại, hiển thị thông báo có gói khuyến mại và đăng kí gói cước cloud khi xác nhận (hiện tại ẩn tính năng này trên Production chờ Cloud release)
+    - Bổ sung tính năng cài đặt lập lịch thông báo
+    - Bổ sung kiểm tra cờ reset khi thêm camera và hiển thị thông báo chờ camera reset nếu cờ được bật
+
+## 1.5.2 (186): 10/07/2026
+
+- Bổ sung version và gửi lệnh cập nhật firmware cho data logger
+
+## 1.5.2 (185): 10/07/2026
+
+- Restore lại mqttv3
+- Camera Rạng Đông:
+  - Bổ sung kiểm tra cờ reset khi thêm camera và hiển thị thông báo
+  - Chỉnh sửa tối ưu luồng cài đặt lập lịch thông báo
+
+## 1.5.2 (185): 06/07/2026
+
+**Camera Rạng Đông:**
+
+- Fix lỗi:
+  - Fix lỗi không phản hồi khi format thẻ nhớ
+  - Fix lỗi không đồng bộ tuần tra giữa các máy và khi thoát màn camera ra và vào lại
+  - Sửa đổi luồng multiview: xem stream 2 camera 1 thời điểm
+  - Fix các lỗi về quyền chia sẻ camera
+  - Fix: Lỗi camera không còn phát Bluetooth nhưng app vẫn hiển thị tên camera trong danh sách có thể quét
+  - Fix: [Bug] Lỗi chưa có popup cảnh báo khi người dùng cài thời gian giữa 2 lần cảnh báo <90 giây
+- Tính năng mới:
+  - Bổ sung kiểm tra camera khuyến mại, đăng kí gói cước cloud khi xác nhận
+  - Bổ sung tính năng cài đặt lập lịch thông báo
+
+**Data logger:**
+
+- Thay đổi cấu trúc màn hình setting của data logger rd
+- Bổ sung cài đặt lại mạng cho data logger rd
+
+## 1.5.2 (184): 03/07/2026
+
+- Thay đổi cấu trúc màn hình setting của data logger rd
+
+## 1.5.2 (Pre-release)
+
+- Thay đổi:
+  - Đèn điều hoà phòng tắm: Cập nhật trạng thái đèn tắt khi đèn sưởi có chế độ OFF
+- Sửa lỗi:
+  - Aptomat WiFi: Sửa lỗi giao diện text "Tổng điện năng tiêu thụ (kWh)" không nhìn thấy ở Light Theme
+
+## 1.5.1 (183): 29/06/2026
+
+**Camera Rạng Đông:**
+
+- Sửa đổi màn hình multiview: Cho phép xem 1 camera 1 lần, những camera còn lại sẽ hiển thị thumbnail
+- Chia sẻ Camera (sửa quyền thì vẫn ko cập nhật theo ds quyền mới)
+- Tính năng tuần tra: không đồng bộ trạng thái đang tuần tra trong TH sử dụng thiết bị khác và đóng app vào lại; fix lỗi không điều khiển được tuần tra trên android
+- Dialog cập nhật góc quay khi nhấn lần thứ 2 không sử dụng được phải thoát app ra vào lại
+- Khi bật đàm thoại trên IOS không bật âm thanh livestream
+- Tăng giảm âm thanh cuộc gọi khi đàm thoại ảnh hưởng tới âm thanh phát ra từ loa của camera
+
+## 1.5.1 (182): 24/06/2026
+
+**Camera Rạng Đông:**
+
+- Fix lỗi loop khi load moment cloud
+
+## 1.5.1 (181): 24/06/2026
+
+**Camera Rạng Đông:**
+
+- Fix lập lịch tuần tra: bổ sung thời gian kết thúc tuần tra
+- Fix momemt cloud: chỉ query moment đến thời điểm thiết bị được tạo
+- iOS: Cập nhật mô tả quyền sử dụng microphone
+- Android: Loại bỏ dependency không sử dụng
+
+## 1.5.1 (179): 20/06/2026
+
+**Camera Rạng Đông:**
+
+- Sửa text "Theo dõi chuyển động" thành "Theo dõi người"
+- Bổ sung switch bật tắt khuôn mặt (theo thiết kế figma)
+- Floating detection menu đổi motion detect -> chế độ riêng tư
+- Lật hình ảnh tạm thời để 2 chế độ: Bình thường, Lật 180 độ
+- Fix rule face
+- Bổ sung tính năng: nâng cấp Firmware
+- Update android FLISDK Cải thiện P2Talk lúc được lúc ko
+
+## 1.5.1 (178): 18/06/2026
+
+**Camera Rạng Đông:**
+
+- Cải tiến điều khiển PTZ: cho phép nhấn giữ để điều khiển, bổ sung joystick
+- Update ios SDK fix lỗi hiển thị sai thông tin đăng nhập
+
+## 1.5.1 (177): 18/06/2026
+
+**Camera Rạng Đông:**
+
+- Loại bỏ cảnh báo "Im lặng" trong cài đặt âm thanh cảnh báo
+- Bổ sung switch tắt/bật nhận diện khuôn mặt ở cài đặt "Phát hiện và cảnh báo"
+- Bổ sung hiệu ứng chụp ảnh/quay phim ở màn hình livestream
+- Sửa giao diện, tăng cường trải nghiệm người dùng
+
+## 1.5.1 (176): 16/06/2026
+
+**Camera Rạng Đông:**
+
+- Sửa đổi giao diện màn hình multiview
+- Fix lỗi cài đặt face camera
+- Button calling: Fix Lỗi đã tắt đàm thoại vào màn hình cài đặt và quay lại, app tự động bật đàm thoại
+- Ẩn nút mua gói cước cloud và các gói cước có sẵn (chỉ hiển thị lịch sử giao dịch)
+- Update android/ios FLISDK: Fix lỗi P2Talk lúc được lúc không, fix lỗi p2talk và adjust volumn ảnh hưởng đến audio xuống camera, Validate các quyền được chia sẻ đối với tài khoản được chia sẻ camera
+- Ẩn tính năng tuần tra ở màn hình cài đặt đối với camera outdoor
+- Bổ sung tính năng điều khiển LED camera
+
+## 1.5.0 (173)
+
+- Đồng bộ tài khoản Tuya: Bổ sung kiểm tra nhà bên Rạng Đông Smart còn tồn tại hay không
+- Sửa lỗi:
+  - Data logger Rạng Đông:
+    - Thay đổi key dailyGridFeedIn, dailyGridPurchased thành dailyFedToGrid, dailyPurchased khi gọi API chart
+    - Không có lựa chọn tham số hiển thị % PIN tại biểu đồ
+  - Ổ cắm thông minh wifi 4/6: Thay đổi title của dialog cài đặt đèn báo
+
+## 1.5.0 (172)
+
+- Thiết bị mới: Data Logger Rạng Đông
+- Thay đổi: Ổ cắm OC09 — thay đổi hiển thị cài đặt nút "Ổ cắm" -> "Trạng thái" tại giao diện cài đặt chi tiết hẹn giờ
+
+## 1.5.0 (171)
+
+- Thay đổi: Cho phép xoá thiết bị WiFi lưu trên RalliSmart ngay cả khi xoá bên Tuya thất bại
+- Công tắc cửa cuốn WiFi: Bổ sung tính năng tích hợp Live view Camera
+- Ổ cắm WiFi 0C09:
+  - Điều chỉnh vị trí nút trên giao diện đúng với vị trí thực tế trên Ổ cắm
+  - Thay đổi tên ổ "Nút" -> "Ổ cắm"
+- Tính năng mới: Trợ giúp và Phản hồi
+
+## 1.5.0 (170)
+
+- Thay đổi: Phân biệt chính xác Ổ cắm kéo dài và Ổ cắm đơn WiFi khi quét thiết bị
+- Thiết bị mới: Công tắc cửa cuốn WiFi
+
+## 1.5.0 (168)
+
+- iOS: Cập nhật Tuya SDK Ver 7.5.0.3
+- Thay đổi luồng đồng bộ tài khoản Tuya:
+  - Đối với tài khoản Ralli chưa có tài khoản Tuya: Tạo mới tài khoản Tuya với username Ralli và mật khẩu sinh ngẫu nhiên (Tuya mặc định tạo 1 nhà mới); Đồng bộ thông tin nhà mới của Tuya với thông tin nhà của RalliSmart
+  - Đối với tài khoản Ralli đã có tài khoản Tuya: Thử đăng nhập tài khoản Tuya theo thứ tự ưu tiên (mật khẩu Tuya mà Cloud RalliSmart lưu → mật khẩu Ralli → mật khẩu do user tự nhập); Tạo mới một nhà Tuya và đồng bộ thông tin nhà với nhà Ralli
+- Thiết bị mới: Ổ cắm kéo dài WiFi OC02
+- Thay đổi:
+  - Điều chỉnh giao diện Switch trên iOS
+  - Bổ sung lưu thông tin version firmware thiết bị WiFi sau khi quét thiết bị thành công
+
+## 1.5.0 (167): 10/06/2026
+
+- Bổ sung cài đặt đóng khung người
+- Loại bỏ thông báo "lỗi cài đặt thiết bị"
+- Cải tiến: Khi lướt thanh timeline tới vị trí không có video, thanh timeline bị back lại vị trí cũ → mong muốn chuyển đến video gần nhất
+- Cải tiến: sửa lại giao diện dialog edit góc tuần tra
+
+## 1.5.0 (166)
+
+- Ngừng hỗ trợ Camera VHT:
+  - Giao diện **Tất cả thiết bị (trang chủ)** và tab **Camera**: Hiển thị thẻ Camera VHT nhưng khi user chọn sẽ thông báo "Loại thiết bị này không còn được hỗ trợ"
+  - Giao diện **Multi-View** và giao diện điều khiển Cửa cuốn: Không hiển thị LiveView
+  - Thêm mới Camera: Không hiển thị loại Camera VHT
+- Thiết bị mới: Cảm biến khói WiFi
+
+## 1.5.0 (10 - 165): 09/06/2026
+
+- Rule cho khuôn mặt người camera Rạng Đông
+- Fix: Xem livestream tại màn hình xoay ngang trên IOS, khi thực hiện thao tác chụp ảnh, App lại bật / tắt báo động
+- Update android SDK:
+  - Sửa lỗi Siren mất trạng thái off
+  - Thêm FaceDetect cho Cloud Motion
+  - Cải thiện P2Talk lúc được lúc ko
+  - Kiểm tra lại khi P2TALK và adjust volumn thì ảnh hưởng đến audio xuống camera
+
+## 1.5.0 (9): 08/06/2026
+
+- Sửa lỗi thêm sửa xoá khuôn mặt cho tính năng AI thông minh
+- Sửa lỗi tính năng tuần tra thủ công
+- Bổ sung Moment Cloud phát hiện khuôn mặt
+- Tính năng mới: button calling (đàm thoại 2 chiều khi nhấn nút dưới camera)
+
+## 1.5.0 (8): 04/06/2026
+
+- Fix lỗi:
+  - Cải thiện chất lượng ảnh và thêm modal xem ảnh khuôn mặt
+  - Bổ sung tính năng add và delete face cho camera
+  - Xem livestream tại màn hình xoay ngang trên android, bật chức năng PTZ, khối PTZ che kín màn hình xem livestream
+  - Update sdk android: Sửa lỗi Push To talk lúc có lúc không, Chuyển output audio Livestream thành Media
+- Bổ sung tính năng mới: tuần tra thủ công
+
+## 1.5.0 (7): 30/05/2026
+
+- Fix lỗi:
+  - Nhấn ra khoảng trống để đóng bàn phím khi nhập thông tin wifi
+  - Lỗi không có âm thanh khi tắt âm thanh livestream trước khi đàm thoại
+  - Hiển thị sai text khi bật/tắt âm thanh cảnh báo thành công
+  - Lỗi đồng bộ thanh timeline và không phát video cuối cùng khi chuyển ngày xem lại
+  - Không tự động chuyển video khi xem lại trên cloud
+  - Lỗi cho phép xóa camera đối với tài khoản được chia sẻ
+  - Chỉnh sửa lại giao diện chặn khi tài khoản chưa được cấp quyền trên camera
+  - Lỗi zoom ở màn hình multi view
+
+## 1.5.0 (6): 28/05/2026
+
+- Update Android SDK:
+  - Fix ListenStatus bị timeout
+  - Fix BleConfig không ngắt kết nối sau khi Setup wifi
+  - Cloud moments: trả về 2200 khi ko có data
+
+## 1.5.0 (5): 27/05/2026
+
+- Chỉnh sửa UI màn hình thanh toán gói cước cloud
+- Sửa lỗi bàn phím bị nhấp nháy liên tục ở màn hình điền thông tin wifi
+- Bổ sung tính năng sắp xếp ở màn hình multiview trong trường hợp hiển thị 1 cột
+- Fix lỗi lắng nghe trạng thái khi thêm camera thành công ngay lập tức
+- Chỉnh sửa ổn định khi quét BLE camera: 3s quét 1 lần
+- Chỉnh sửa giao diện nút đàm thoại 2 chiều
+- Fix tính năng khoanh vùng an ninh đôi khi tự động thoát (văng ra ngoài) hoặc báo lỗi trong quá trình thiết lập
+- Chỉnh sửa cơ chế tải sự kiện cloud
+- Bổ sung "Thời hạn bảo hành:"
+- IOS: Cập nhật SDK fix lỗi không thêm được cam khi cắm LAN
+- Android: Cập nhật SDK fix lỗi điều chỉnh âm lượng khi xem cam bị nhận diện nhầm thành "âm lượng cuộc gọi" thay vì âm lượng Media
+
+## 1.5.0 (4): 21/05/2026
+
+- Bổ sung kiểm tra lại giao dịch thanh toán cloud trong trường hợp ứng dụng bị crash hoặc mất kết nối internet
+- Tích hợp menu nhận diện và phát hiện khuôn mặt cho camera RangDong
+- Sửa thông báo phát hiện chuyển động
+
+## 1.5.0 (3): 19/05/2026
+
+- Fix lỗi giật lag khi back từ màn hình multiview (ios)
+- Fix lỗi không tự động điền thông tin wifi khi cấu hình camera
+- Ẩn cài đặt camera đối với thành viên không phải chủ nhà và không được chia sẻ camera
+- Fix lỗi không thêm được camera nếu cắm LAN
+- Sửa đổi tính năng thanh toán gói cước cloud
+- Cải thiện tốc độ kết nối livestream iOS
+- Fix lỗi crash app khi thêm camera trong trường hợp đăng kí dịch vụ thất bại
+
+## 1.5.0 (2): 13/05/2026
+
+- Bổ sung tính năng mới:
+  - Tính năng cài đặt góc quay tuần tra
+  - Tính năng cài lịch tuần tra
+  - Tính năng chia sẻ camera
+  - Tính năng quản lý gói cước cloud và thanh toán gói cước cloud
+
+## 1.4.1 (160)
+
+- Bổ sung luồng xoá dữ liệu chia sẻ khi xoá tài khoản Quản trị viên khỏi nhà
+
+## 1.4.0 (159)
+
+- Sửa lỗi không hiển thị tích chọn Thiết bị trong giao diện phân quyền của thành viên sau khi chủ nhà thêm thiết bị mới vào Phòng được chia sẻ
+
+## 1.4.0 (158)
+
+- Sửa lỗi đồng bộ sai thông tin quyền khi thực hiện thao tác xoá thành viên sau đó đổi chủ nhà
+
+## 1.4.0 (157)
+
+- Sửa lỗi đồng bộ sai thông tin quyền của chủ nhà
+- Bổ sung luồng cập nhật thông tin chủ nhà tại giao diện Chi tiết Nhà
+
+## 1.4.0 (156)
+
+- Sửa lỗi chọn phòng khi phân quyền
+
+## 1.4.0 (155)
+
+- Sửa lỗi không load được thông tin sau khi xóa quyền và thêm lại ở TV
+
+## 1.4.0 (154)
+
+- Bổ sung xoá thiết bị ở tài khoản thành viên khi:
+  - Tài khoản chủ nhà xoá thiết bị
+  - Tài khoản chủ nhà reset cứng thiết bị quét lại
+
+## 1.4.0 (153)
+
+- Sửa lỗi mất phòng khi cập nhật phòng
+- Sửa lỗi vẫn hiển thị check all thiết bị khi share
+- Sửa lỗi reload danh sách thiết bị, phòng tại màn quản lý
+- Cập nhật xóa quyền member
+- Sửa chọn tất cả thiết bị trong phòng khi chọn phòng phân quyền
+
+## 1.4.0 (152)
+
+- Mặc định tích chọn tất cả phòng và thiết bị khi chia sẻ quyền lần đầu
+- Sửa lỗi đồng bộ mất thiết bị sau khi tài khoản chủ nhà cập nhật thông tin thiết bị
+- Sửa lỗi hiển thị danh sách tích chọn quyền cũ sau khi chia sẻ thành công
+
+## 1.4.0 (151)
+
+- Tính năng mới: Phân quyền Phòng/Thiết bị theo tài khoản thành viên
+
+## 1.4.0 (150)
+
+- Bổ sung kiểm tra điều kiện số lượng thiết bị để hiển thị icon sắp xếp
+- Bổ sung luồng reload thứ tự sắp xếp
+
+## 1.4.0 (149)
+
+- Tính năng mới: Sắp xếp Phòng/Thiết bị
+
+## 1.4.0 (148)
+
+- Sửa lỗi giao diện danh sách Phòng tại Trang chủ khi xoay ngang trên iPad
+- Bổ sung giao diện khi không có Danh sách khuyến nghị khi xoay ngang màn hình
+- Bổ sung cảnh báo khi cấu hình thời gian hẹn tắt của công tắc quá 18h
+
+## 1.4.0 (147)
+
+- Cập nhật giao diện khi xoay ngang màn hình: Trang chủ/Màn hình Điều khiển Công tắc cảm ứng
+
+## 1.4.0 (146)
+
+- Tự động tải lại danh sách lịch sử hoạt động của thiết bị mỗi 5s
+
+## 1.4.0 (145)
+
+- Bổ sung tab Thiết bị Smart và Đèn tại Trang chủ
+- Tính năng mới: Lịch sử hoạt động của các loại thiết bị:
+  - Công tắc cửa cuốn BLE (22018, 22025, 22036)
+  - Công tắc cửa cuốn BLE-WiFi (22044, 22045)
+  - Công tắc cảm ứng Ralli (22012, 22013, 22014, 22015)
+  - Công tắc cảm ứng Ralli vuông (22019, 22020, 22021, 22022)
+  - Công tắc cảm ứng Ralli mẫu mới (22026 -> 22033)
+  - Công tắc cảm ứng BLE-WiFi (22040, 22041, 22042, 22043)
+  - Công tắc cảm ứng BLE-WiFi vuông (22048, 22049, 22050, 22051)
+
+## 1.3.1 (144)
+
+- Sửa lỗi không hiển thị thiết bị khi quét qua Cloud ngay sau khi thêm mới HC (xảy ra khi bật cả Wifi và 5G, quét qua 5G khi tắt Wifi hoặc đổi mạng Wifi khác)
+
+## 1.3.1 (143)
+
+- Tăng Thời gian chờ lưu Hẹn giờ cho Công tắc từ 10s -> 20s
+- Thêm Cảnh báo khi cài đặt đếm ngược nhỏ hơn 5s đối với Công tắc trên HC version < 2.0.0
+- AiBox:
+  - Tách Cấu hình nhận diện Khói và Ngã thành hai tiến trình độc lập
+  - Sửa lỗi cập nhật sai danh sách camera xuống aibox sau khi cài đặt tiến trình Khu vực và quay lại giao diện Chi tiết AiBox
+- Cập nhật icon cho các Công tắc hình vuông
+- Sửa lỗi không quét được thiết bị ghép nối qua Cloud với HC version > 2.0.0
+
+## 1.3.1 (142)
+
+- Cập nhật tên Cảnh mặc định theo thứ tự
+- Cập nhật thuộc tính thiết bị cho HC version > 2.0.0:
+  - Đèn điều hòa phòng tắm: TIME_OFF, TIME_DRY, PERIOD_DRY, TIME_OFF_FAN
+  - Cảm biến chuyển động CB15 V2: LUX_MIN, LUX_MAX, MOTION_DISTANCE_MIN/MAX, MOTION_SENSITIVE, BREATH_DISTANCE_MIN/MAX, BREATH_SENSITIVE
+- AIBox:
+  - Khôi phục giao diện cài đặt Rule đầu vào khu vực
+  - Bổ sung cài đặt Rule đầu vào Cảnh báo Ngã và Khói cháy
+  - Thêm màn hình cài đặt Tiến trình Cảnh báo Ngã và Khói cháy cho camera
+- Camera Rạng Đông:
+  - Fix lỗi bị crash app khi thay đổi ngày xem lại
+  - Sửa lỗi không quét cấu hình được camera qua APmode (IOS)
+  - Fix lỗi không tải được thông tin chi tiết camera trên android
+  - Fix lỗi bị livestream bị treo frame cuối cùng trước khi bật chế độ riêng tư (IOS)
+  - Upgrade android FliSDK phiên bản 0.4.5, ios phiên bản v1.3.5.1 (bản vá FliSDK version: 3.0.11): Điều chỉnh thời gian Timeout Connect livestream (Android và iOS); Session cache (Android)
+
+## 1.3.1 (141)
+
+- Thay đổi trạng thái thiết bị khi điều khiển tại thẻ thiết bị trang chủ (Công tắc chuyển mạch, Ổ cắm công tắc, Công tắc núm xoay)
+- Sửa lỗi:
+  - Sửa lỗi hiển thị sai thời gian sau khi cài đặt Hẹn tắt nút 2 Công tắc âm trần trên HC version > 2.0.0
+  - Sửa lỗi không cài đặt được Camera để vẽ Zone AiBox
+- Camera Rạng Đông:
+  - Sửa lỗi bị đen màn hình khi vào singleview từ multiview
+  - Cho phép chỉ chọn 1 camera khi cấu hình qua ble
+  - Sửa text "Tắt chế độ ban đêm"
+  - Disable icon âm thanh livestream khi đang sử dụng đàm thoại 2 chiều
+  - Sửa lỗi ngược điều khiển âm thanh moment cloud android
+  - Sửa lỗi thi thoảng bị crash app khi vào màn hình playback
+  - Bổ sung đăng kí/gia hạn gói dịch vụ cloud
+
+## 1.3.1 (140)
+
+- Thay đổi số lượng cảnh mặc định khi thêm thiết bị vào phòng từ 6 thành 4 cảnh (Tắt phòng, Mùa hè, Trung tính, Sinh nhật)
+- Quét thiết bị: Bổ sung kiểm tra version HC hỗ trợ tính năng quét thiết bị qua Cloud (version ≥ 2.2.3)
+- AIBox: Bổ sung cài đặt Cảnh báo Ngã/Khói cháy
+- Camera Rạng Đông:
+  - Fix lỗi:
+    - Fix lỗi đã xem hết video moment cloud cũ, không tự phát video tiếp theo
+    - Fix lỗi không trở về trạng thái âm thanh livestream cũ khi bật đàm thoại 2 chiều
+    - Fix lỗi đồng bộ thanh danh sách video khi điều hướng sang tab phát lại trên thẻ nhớ
+    - Tăng timeout cài đặt camera tránh lỗi quá timeout nhưng vẫn cài đặt thành công
+    - Fix lỗi vẫn đen màn hình khi tắt chế độ riêng tư nhanh ở màn hình livestream
+    - Fix lỗi không nhấn được ghi hình khi chưa cấp quyền máy ảnh trên IOS
+    - Reapply tốc độ phát sự kiện cloud khi chuyển video
+    - Fix lỗi crash app khi xoay ngang màn hình trên IOS
+  - Tính năng mới:
+    - Bổ sung cài đặt tắt bật theo dõi chuyển động, phát hiện khuôn mặt và đóng khung người
+    - Bổ sung cài đặt lịch trình chế độ riêng tư
+    - Bổ sung cài đặt lịch trình cảnh báo
+    - Bổ sung hình ảnh khi cài đặt vùng an ninh
+
+## 1.2.1 (139): 16/04/2026
+
+- Loại bỏ cơ chế preload livestream
+- Thêm thông báo "Tính năng cập nhật ở các phiên bản tiếp theo" cho các tính năng AI và Chia sẻ Camera chưa hoàn thiện
+- Bổ sung kiểm tra dịch vụ Camera Rạng Đông khi thêm qua ble
+- Bổ sung cơ chế tự động làm mới token khi token hết hạn hoặc không hợp lệ
+- Fix lỗi crash app trên iphone 6 (ios ver15) khi xoay ngang màn hình
+- Bổ sung dialog xoá cứng camera trong trường hợp không xoá được chủ sở hữu ở SDK
+- Bổ sung cơ chế lazy loading sự kiện cloud (lấy 100 sự kiện trong 2 tiếng, người dùng kéo hết danh sách sẽ tự động lấy tiếp)
+
+## 1.2.1 (138): 14/04/2026
+
+- Đổi FHD -> 2K
+- Fix text "Cấu hình thành công cho loa" khi cấu hình lại wifi
+- Mặc định video sự kiện trên cloud phải phát video gần nhất; đảo thứ tự video tại tab sự kiện (video gần nhất lên trên cùng)
+- Fix lỗi không lật vùng an ninh khi cài đặt lật ảnh
+- Fix: Bổ sung cường độ tín hiệu và prewarm video bằng việc connect trước (theo đề xuất của FPT)
+- IOS:
+  - Fix: yêu cầu bật bluetooth nếu chưa bật trên ios khi quét ble
+  - Fix lỗi không điền thông tin SSID wifi khi thêm camera trên IOS
+  - Bổ sung record có âm thanh livestream/playback SD card/moment Cloud
+  - Xem livestream và mở audio lần đầu không có tiếng (xảy ra trên ios đời cao và chỉ bị lần đầu vào app)
+  - Fix lỗi vẫn thực hiện thao tác quét QR khi app ở màn hình nhập thông tin wifi
+  - Sửa lỗi điều khiển ngược chiều PTZ
+- Android:
+  - Fix lỗi không phát toàn bộ video khi chọn xem lại 1 video trên thẻ nhớ
+  - Fix lỗi không snapshot được playback SD card
+  - Fix lỗi pause/resume -> Cài đặt độ phân giải không có callback onchangeresolution trả về
+  - Fix lỗi không có âm thanh khi play Moment Cloud (trên thiết bị SS20FE)
+  - Bổ sung Record Moment Cloud luôn có âm thanh
+  - Cải thiện tốc độ Connect LiveStream ở lần đầu tiên
+
+## 1.2.1 (137): 10/04/2026
+
+- Fix hiển thị sai vùng cảnh báo sau khi cài đặt (android)
+- Mặc định hiển thị vùng an ninh là toàn màn hình
+- Fix lỗi zoom livestream không mượt mà trên (android) (loại bỏ gesture ở JS)
+- Fix lỗi xem multiview: zoom stream bị tràn màn hình (android)
+- Fix cảnh báo: Nếu bật cảnh báo và tắt từ IOS, không có callback tắt android (không đồng bộ)
+- Fix lỗi Không ổn định khi cấu hình qua APmode (IOS)
+- Fix lỗi ẩn app (cho app chạy ngầm) khi vào lại không giữ được trạng thái livestream cũ
+
+## 1.2.1 (136): 07/04/2026
+
+- Chỉnh sửa cơ chế tải dữ liệu video từ thẻ nhớ
+- Bổ sung thumbnail video xem lại qua thẻ nhớ
+- Bổ sung cài đặt khoảng cách giữa 2 lần cảnh báo
+- Chỉnh sửa text tại dialog xác nhận kết nối dây LAN khi quét Camera outdoor (sửa theo thiết kế figma)
+- Bật tính năng đàm thoại 2 chiều -> Fix Icon Âm thanh live chuyển từ trạng thái tắt sang bật nhưng không có âm thanh live
+- Fix lỗi xem fullscreen không giữ setting cũ
+- Fix lowercase serial khi thêm camera cloud Rạng Đông
+- Update SDK android: Fix Snapshot Cloud playback, Fix OnPlayInfo dừng khi download thumbnail (SD), Fix "Siren vẫn trả về 1 callback onsiren sau callback offsiren", Fix "Khi bật siren và trong thời gian bật đàm thoại 2 chiều, ko có callback tắt siren", Fix record livestream luôn có âm thanh
+- Sửa lỗi cài đặt độ nhạy micro mức 4,5 khi tải lại setting hiển thị 3
+- Chỉnh sửa nghiệp vụ tính năng AI phát hiện
+- Sửa lỗi xoay ngang màn hình nhưng vẫn scale theo chiều dọc do điện thoại không bật tự động xoay
+- Bổ sung cơ chế kiểm tra app chạy ngầm (background)
+
+## 1.2.1 (135): 03/04/2026
+
+- Thay đổi luồng onboarding camera rạng đông (apmode, ble)
+- Thay đổi UI cấu hình mạng
+- Chỉnh sửa giao diện và xử lý dữ liệu xem lại qua thẻ nhớ
+- Bổ sung chụp/ghi hình moment cloud
+- Chỉnh sửa giao diện màn hình vẽ vùng cảnh báo
+
+## 1.2.1 (134): 01/04/2026
+
+- Bổ sung rule CameraRangDong
+
+## 1.2.1 (133): 31/03/2026
+
+- Fix lỗi không scroll được ở màn hình multiview
+- Tự động play moment cloud, phát video moment cloud khi kéo thanh thước
+- Fix lỗi xem live camera mở âm thanh, nếu ẩn ứng dụng vào lại thì sẽ mất âm thanh (icon loa vẫn là mở)
+- Bổ sung chi tiết sự kiện ảnh moment cloud
+- Sửa đường dẫn lưu ảnh và video khi chụp/ghi hình (lưu ở thư viện ảnh)
+- Bỏ qua cấu hình wifi nếu cắm LAN
+- Bổ sung tắt âm thanh cảnh báo
+- Bổ sung tải xuống video moment cloud
+- Fix cài đặt mode lưu trữ sd
+- Bổ sung rename modal màn hình chi tiết camera
+- Phát video sd mới nhất thay vì video đầu tiên
+- Hạn chế các tính năng nếu đang ở chế độ riêng tư
+
+## 1.2.1 (132)
+
+- Hot fix không đăng ký được camera (bổ sung cơ chế clear thiết bị cũ)
+
+## 1.2.1 (131)
+
+- Fix lỗi không quét được thiết bị qua BLE (android)
+- Bổ sung tính năng cài đặt mạng
+- Bổ sung tính năng zoom in/out màn xem lại qua SD/cloud
+- Bổ sung dialog bỏ qua cài đặt wifi nếu camera được cắm LAN (đối với cam outdoor)
+- Bổ sung khởi động lại thiết bị (reboot)
+- Fix giật lag khi kéo thanh tua playback (android)
+- Bổ sung cơ chế thử lại thêm camera tại bước thất bại
+- Đồng bộ guid camera với cloud
+
+## 1.2.0 (130)
+
+- Bổ sung tính năng zoom in/out livestream
+- Tắt báo động
+- Format thẻ nhớ
+- Chỉnh sửa giao diện luồng onboarding camera (thêm camera qua BLE, apmode)
+- Sửa lỗi không quét được nhiều camera (BLE)
+- Sửa giao diện xem lại qua thẻ nhớ
+- Bổ sung load dữ liệu moment cloud tại tab cloud màn hình livestream
+
 ## [1.5.5]
 - Sửa lỗi CRM Android
 - Sửa lỗi thông báo android 13
