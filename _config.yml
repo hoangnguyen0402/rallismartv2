@@ -22,3 +22,14 @@ styles: [agate, androidstudio, arta, asceti, atelier-cave.dark, atelier-cave.lig
 # Build settings
 highlighter: null
 markdown: kramdown
+
+# Files/folders to exclude from the built site
+exclude:
+  - "*.docx"
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - LICENSE
+  - vercel.json
+  - .bundle
