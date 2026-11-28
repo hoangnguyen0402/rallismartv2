@@ -6,7 +6,7 @@ sitemap:
   priority: 0.9
 ---
 
-<img src="{{ '/assets/img/pudhina.jpg' | prepend: site.baseurl }}" id="about-img">
+<img src="{{ '/assets/img/logo.png' | prepend: site.baseurl }}" id="about-img" alt="RalliSmart">
 
 # Ứng dụng Android
 
@@ -20,6 +20,28 @@ Production: [https://install.appcenter.ms/.../.../.../fpt-production](https://in
 # Ứng dụng iOS
 
 Testflight: [https://testflight.apple.com/join/0Zg2onVM](https://testflight.apple.com/join/0Zg2onVM)
+
+---
+
+# Hướng dẫn xoá tài khoản
+
+Bạn có thể xoá tài khoản RalliSmart ngay trong ứng dụng theo các bước sau. Khi xoá tài khoản, **toàn bộ dữ liệu cá nhân của bạn sẽ bị xoá vĩnh viễn và không thể hoàn tác**.
+
+1. Mở tab **Cài đặt**, chọn **Cài đặt chung** để vào trang **Tài khoản**.
+2. Tại trang **Tài khoản**, chọn **Xoá tài khoản**, sau đó xác nhận bằng nút **Xoá** trong hộp thoại.
+
+<div style="display:flex;flex-wrap:wrap;gap:24px;justify-content:center;margin:24px 0;">
+  <figure style="margin:0;max-width:260px;text-align:center;">
+    <img src="{{ '/screenshots/profile.png' | prepend: site.baseurl }}" alt="Màn hình Cài đặt tài khoản RalliSmart" style="width:100%;border:1px solid #e5e5e5;border-radius:16px;">
+    <figcaption style="margin-top:8px;color:#666;font-size:90%;">Bước 1 — Cài đặt &rsaquo; Cài đặt chung</figcaption>
+  </figure>
+  <figure style="margin:0;max-width:260px;text-align:center;">
+    <img src="{{ '/screenshots/select-delete.png' | prepend: site.baseurl }}" alt="Hộp thoại xác nhận xoá tài khoản RalliSmart" style="width:100%;border:1px solid #e5e5e5;border-radius:16px;">
+    <figcaption style="margin-top:8px;color:#666;font-size:90%;">Bước 2 — Xoá tài khoản &rsaquo; xác nhận Xoá</figcaption>
+  </figure>
+</div>
+
+Nếu cần hỗ trợ, vui lòng liên hệ: [technical@rangdong.com.vn](mailto:technical@rangdong.com.vn) hoặc hotline [1900 2098](tel:19002098).
 
 ---
 
