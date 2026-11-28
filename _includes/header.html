@@ -1,6 +1,8 @@
 <header class="header">
     <div class="navigation">
-        <a href="{{ '/' | prepend: site.baseurl }}" class="logo">{{ site.title }}</a>
+        <a href="{{ '/' | prepend: site.baseurl }}" class="logo">
+            <img src="{{ '/assets/img/logo.png' | prepend: site.baseurl }}" alt="{{ site.title }}" class="logo__img">
+        </a>
         <ul class="menu">
             <li class="menu__entry"><a href="{{ '/resume' | prepend: site.baseurl }}">RalliSmart</a></li>
             <li class="menu__entry"><a href="{{ '/privacy-policy' | prepend: site.baseurl }}">Chính Sách Bảo Mật</a>

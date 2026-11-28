@@ -1,15 +1,29 @@
 @charset "UTF-8";
+/* =Brand colors *//*************************************************************/
+  :root {
+    --brand: #3BCCA1;
+    --brand-dark: #2BA583;
+    --brand-darker: #1F8468;
+    --ink: #012820;
+    --muted: #6E8A82;
+    --bg: #FFFFFF;
+    --bg-soft: #F2FBF8; }
+
 /* =Base *//*************************************************************/
   body {
-    font-family: 'Quicksand', sans-serif;  
+    font-family: 'Quicksand', sans-serif;
     font-size: 100%;
-    color: #012;
-    background-color: #FFF; }
+    color: var(--ink);
+    background-color: var(--bg); }
 
   a {
-    color: #57A;
+    color: var(--brand-dark);
     font-weight: bold;
     text-decoration: none; }
+
+  a:hover {
+    color: var(--brand-darker);
+    text-decoration: underline; }
 
   p, ul, ol, dl {
     font-size: 100%;
@@ -42,7 +56,7 @@
       font-weight: 400; }
 
   strong {
-    color: #16a085; }
+    color: var(--brand-dark); }
 
   .wrapper {
     max-width: 800px;
@@ -56,18 +70,27 @@
     float: left; }
 
   .logo {
-    font-size: 300%;
-    font-weight: 700;
-    color: #16a085;
+    display: block; }
+
+  .logo__img {
+    height: 52px;
+    width: auto;
     display: block; }
 
   .menu {
-    color: #828282;
+    color: var(--muted);
     font-size: 150%;
     margin: 0px;
     margin-top: 6px;
     padding: 0px;
     list-style-type: none; }
+
+  .menu__entry a {
+    color: var(--muted); }
+
+  .menu__entry a:hover {
+    color: var(--brand-dark);
+    text-decoration: none; }
 
   .menu__entry {
     display: inline-block;
@@ -81,12 +104,16 @@
   .social-links {
     float: right;
     font-size: 150%;
-    color: #828282;
+    color: var(--muted);
     list-style-type: none; }
 
   .social-links__entry {
     display: inline-block;
-    margin-left: 10px; }
+    margin-left: 10px;
+    color: var(--muted); }
+
+  .social-links__entry:hover {
+    color: var(--brand-dark); }
 
 /* =Titles *//*************************************************************/
   .page-title {
@@ -95,12 +122,13 @@
 
   .page-title__text {
     font-weight: 700;
-    font-size: 150%; }
+    font-size: 150%;
+    color: var(--brand-dark); }
 
   .page-title__subtitle {
     font-weight: 400;
     font-size: 75%;
-    color: #828282; }
+    color: var(--muted); }
 
 /* =Post teasers *//*************************************************************/
   .list-posts {
@@ -169,8 +197,7 @@
 
 /* =Main Page *//*************************************************************/
   #about-img {
-    border-radius: 13%;
-    max-width: 125px;
+    max-width: 180px;
     margin: auto;
     margin-bottom: 3%;
   }
@@ -195,6 +222,9 @@
       display: block;
       text-align: center;
       width: 100%; }
+
+    .logo__img {
+      margin: 0 auto; }
 
     .social-links {
       font-size: 200%;
