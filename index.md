@@ -6,8 +6,6 @@ sitemap:
   priority: 0.9
 ---
 
-<img src="{{ '/assets/img/logo.png' | prepend: site.baseurl }}" id="about-img" alt="RalliSmart">
-
 # Tải ứng dụng
 
 Ứng dụng Android (Google Play): [https://play.google.com/store/apps/details?id=vn.com.rangdong.rallismartv3dev&hl=vi](https://play.google.com/store/apps/details?id=vn.com.rangdong.rallismartv3dev&hl=vi)
