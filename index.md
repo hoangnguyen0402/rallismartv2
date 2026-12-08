@@ -16,6 +16,15 @@ sitemap:
 
 Xem các sản phẩm thuộc giải pháp nhà thông minh Rạng Đông: [https://rangdong.com.vn/nha-thong-minh-rang-dong.html](https://rangdong.com.vn/nha-thong-minh-rang-dong.html)
 
+# Biểu mẫu chính sách
+
+- [Chính sách bảo mật]({{ '/assets/file/chinh-sach-bao-mat.pdf' | prepend: site.baseurl }}){:target="_blank" rel="noopener"}
+- [Tiếp nhận và giải quyết phản ánh, yêu cầu, khiếu nại]({{ '/assets/file/tiep-nhan-giai-quyet-khieu-nai.pdf' | prepend: site.baseurl }}){:target="_blank" rel="noopener"}
+- [Chính sách giá]({{ '/assets/file/chinh-sach-gia.pdf' | prepend: site.baseurl }}){:target="_blank" rel="noopener"}
+- [Chính sách thanh toán]({{ '/assets/file/chinh-sach-thanh-toan.pdf' | prepend: site.baseurl }}){:target="_blank" rel="noopener"}
+- [Điều kiện cung cấp dịch vụ]({{ '/assets/file/dieu-kien-cung-cap-dich-vu.pdf' | prepend: site.baseurl }}){:target="_blank" rel="noopener"}
+- [Chính sách hoàn tiền]({{ '/assets/file/chinh-sach-hoan-tien.pdf' | prepend: site.baseurl }}){:target="_blank" rel="noopener"}
+
 ---
 
 # Hướng dẫn xoá tài khoản

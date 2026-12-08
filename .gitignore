@@ -6,3 +6,4 @@ vendor
 
 # Source documents (not for publishing)
 *.docx
+.DS_Store

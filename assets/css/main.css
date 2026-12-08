@@ -531,3 +531,25 @@
     background-color: var(--brand);
     color: #FFFFFF;
     text-decoration: none; }
+
+/* =Footer *//*************************************************************/
+  .footer {
+    margin-top: 48px;
+    padding: 24px 0 8px;
+    border-top: 1px solid #E5EFEB;
+    text-align: center; }
+
+  .footer__bct {
+    display: inline-block; }
+
+  .footer__bct-img {
+    height: 44px;
+    width: auto;
+    display: inline-block;
+    margin: 0 auto; }
+
+  .footer__copyright {
+    margin-top: 12px;
+    font-size: 80%;
+    color: var(--muted); }
+
