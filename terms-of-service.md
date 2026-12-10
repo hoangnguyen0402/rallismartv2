@@ -36,7 +36,17 @@ Rạng Đông hoan nghênh và tiếp nhận các báo cáo về lỗ hổng b�
 
 - **Kênh tiếp nhận:** gửi báo cáo qua email [technical@rangdong.com.vn](mailto:technical@rangdong.com.vn) hoặc hotline [1900 2098](tel:19002098).
 - **Nội dung báo cáo nên bao gồm:** mô tả lỗ hổng, sản phẩm/phiên bản bị ảnh hưởng, các bước tái hiện và mức độ ảnh hưởng (nếu có).
-- **Quy trình xử lý:** tiếp nhận → xác minh → đánh giá mức độ → khắc phục và phản hồi cho người báo cáo trong thời gian sớm nhất.
+- **Quy trình xử lý:** tiếp nhận → xác minh → đánh giá mức độ → khắc phục và phản hồi cho người báo cáo.
+
+### Khung thời gian xử lý lỗ hổng bảo mật
+
+- **Xác nhận đã nhận báo cáo:** trong vòng 01 ngày làm việc kể từ khi nhận được báo cáo.
+- **Xác minh và đánh giá mức độ:** trong vòng 03 ngày làm việc. Rạng Đông sẽ thông báo cho người báo cáo kết quả xác minh và mức độ nghiêm trọng của lỗ hổng.
+- **Khắc phục:**
+  - Lỗ hổng mức nghiêm trọng hoặc cao: ưu tiên xử lý ngay, phát hành bản vá trong vòng 07 ngày làm việc kể từ khi xác minh.
+  - Lỗ hổng mức trung bình hoặc thấp: khắc phục trong bản cập nhật định kỳ tiếp theo của ứng dụng hoặc firmware, tối đa 90 ngày.
+  - Trường hợp cần phối hợp với đối tác hoặc nhà cung cấp bên thứ ba, Rạng Đông sẽ thông báo cho người báo cáo về thời hạn dự kiến.
+- **Phản hồi kết quả:** Rạng Đông thông báo cho người báo cáo khi lỗ hổng đã được khắc phục.
 
 Rạng Đông cam kết bảo mật thông tin của người báo cáo và không áp dụng bất kỳ hành động pháp lý nào đối với các báo cáo được thực hiện một cách thiện chí, có trách nhiệm (không khai thác, không phát tán lỗ hổng ra bên ngoài trước khi được khắc phục).
 
@@ -79,7 +89,17 @@ Rang Dong welcomes and accepts reports of security vulnerabilities related to th
 
 - **Reporting channel:** send reports via email [technical@rangdong.com.vn](mailto:technical@rangdong.com.vn) or hotline [1900 2098](tel:19002098).
 - **A report should include:** a description of the vulnerability, the affected product/version, reproduction steps and the impact level (if any).
-- **Handling process:** receive → verify → assess severity → remediate and respond to the reporter as soon as possible.
+- **Handling process:** receive → verify → assess severity → remediate and respond to the reporter.
+
+### Vulnerability handling timeline
+
+- **Acknowledgement of receipt:** within 01 business day of receiving the report.
+- **Verification and severity assessment:** within 03 business days. Rang Dong will inform the reporter of the verification result and the severity of the vulnerability.
+- **Remediation:**
+  - Critical or high severity vulnerabilities: handled with top priority, with a patch released within 07 business days of verification.
+  - Medium or low severity vulnerabilities: fixed in the next scheduled update of the application or firmware, within 90 days at most.
+  - Where coordination with partners or third-party providers is required, Rang Dong will inform the reporter of the expected timeline.
+- **Result notification:** Rang Dong will notify the reporter once the vulnerability has been fixed.
 
 Rang Dong commits to keeping the reporter's information confidential and will not take any legal action against reports made in good faith and in a responsible manner (no exploitation, no public disclosure of the vulnerability before it is fixed).
 
